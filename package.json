@@ -1,0 +1,22 @@
+{
+  "name": "@pureauth/js",
+  "version": "1.1.0",
+  "description": "PureAuth-JavaScript-Example — official PureAuth client SDK for Node.js",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["pureauth", "licensing", "hmac", "auth"],
+  "license": "MIT"
+}
